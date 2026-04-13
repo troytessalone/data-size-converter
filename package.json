@@ -2,11 +2,10 @@
   "name": "data-size-converter",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "scripts": {
+    "dev:cloudflare": "wrangler dev -c cloudflare/wrangler.toml",
+    "deploy:cloudflare": "wrangler deploy -c cloudflare/wrangler.toml",
     "dev:vercel": "vercel dev",
-    "dev:cloudflare": "wrangler dev cloudflare/worker.js",
-    "deploy:cloudflare": "wrangler deploy cloudflare/worker.js",
     "deploy:vercel": "vercel --prod"
   },
   "devDependencies": {
