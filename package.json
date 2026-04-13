@@ -1,0 +1,15 @@
+{
+  "name": "data-size-converter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:vercel": "vercel dev",
+    "dev:cloudflare": "wrangler dev cloudflare/worker.js",
+    "deploy:cloudflare": "wrangler deploy cloudflare/worker.js",
+    "deploy:vercel": "vercel --prod"
+  },
+  "devDependencies": {
+    "wrangler": "^4.11.1"
+  }
+}
